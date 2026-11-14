@@ -15,7 +15,7 @@ def generate_order(num_orders)->List[Dict[str,Any]]:
 
 
     for i in range(num_orders):
-        order_id = i+10000
+        order_id = i+10200
         if order_id in order_ids:
             order_id = fake.random_number(digits=5)  # Generate a new order_id if it already exists
         customer_id = fake.random_element(elements=customer_ids)
